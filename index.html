@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Website</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="vendors/bootstrap/css/bootstrap.min.css">
+
+    <!-- Style -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8.4.5/swiper-bundle.min.css"/>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* FIX SWIPER */
+        .portfolio-swiper {
+            padding-bottom: 40px; /* space untuk pagination */
+        }
+
+        .portfolio-section .card {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .swiper-button-next,
+        .swiper-button-prev {
+            color: #000;
+        }
+
+        .swiper-pagination-bullet-active {
+            background: #ff7b00;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Maula Danish</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#header">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#portfolio">Portofolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skill</a></li>
+        <li class="nav-item"><a class="nav-link" href="#timeline">Timeline</a></li>
+        <li class="nav-item"><a class="nav-link" href="#certificate">Achievement</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<section>
+  <div class="header-section" id="header">
+    <div class="container">
+      <div class="row align-items-center justify-content-between">
+        
+        <div class="col-md-6">
+          <p class="text-orange fw-semibold">Maula Danish Wardana</p>
+          <h1 class="header-title text-uppercase fw-bold mb-5">
+            Software Engineer <br class="d-none d-md-block"> Based Indonesia
+          </h1>
+
+          <a href="#" class="header-skill d-inline-flex align-items-center gap-2">
+              Web Development <i class="bi bi-arrow-right"></i>
+          </a><br>
+          <a href="#" class="header-skill d-inline-flex align-items-center gap-2">
+              Mobile Development <i class="bi bi-arrow-right"></i>
+          </a><br>
+          <a href="#" class="header-skill d-inline-flex align-items-center gap-2">
+              Graphic Design <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="col-md-5">
+          <img src="assets/danish.jpeg" class="header-img" alt="">
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio-section" id="portfolio">
+  <div class="container">
+    <p class="text-orange fw-semibold">Portfolio</p>
+    <h2 class="section-title mb-5">selected works</h2>
+
+    <div class="swiper portfolio-swiper">
+
+      <div class="swiper-wrapper">
+
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+          <div class="card">
+            <div class="card-body">
+              <img src="assets/tugas1.png" class="card-img-top rounded mb-3">
+              <h6 class="fw-semibold">Website Inventory</h6>
+              <a href="https://github.com/danishwardana/Inventory-Website" class="text-orange">Detail Portfolio</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+          <div class="card">
+            <div class="card-body">
+              <img src="assets/tugas2.png" class="card-img-top rounded mb-3">
+              <h6 class="fw-semibold">Mummy Escape</h6>
+              <a href="https://mummyescape.netlify.app/" class="text-orange">Detail Portfolio</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide">
+          <div class="card">
+            <div class="card-body">
+              <img src="assets/tugas3.png" class="card-img-top rounded mb-3">
+              <h6 class="fw-semibold">Tech With Me</h6>
+              <a href="https://beritateknologi21.netlify.app/" class="text-orange">Detail Portfolio</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="swiper-slide">
+          <div class="card">
+            <div class="card-body">
+              <img src="assets/tugas4.png" class="card-img-top rounded mb-3">
+              <h6 class="fw-semibold">Website Berita</h6>
+              <a href="https://github.com/danishwardana/dgs.com" class="text-orange">Detail Portfolio</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ADD PAGINATION + NAV -->
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- Skill -->
+ <section class="skills-section" id="skills">
+  <div class="container">
+    <div class="row align-items-center justify-content-between">
+      <div class="col-md-6">
+        <p class="text-orange fw-semibold">Skills</p>
+        <h2 class="section-tittle text-white mb-5">Programming Skills</h2>
+
+        <div class="mb-3">
+          <div class="d-flex align-items-centers justify-content-between mb-2">
+            <p class="text-white text-uppercase fw-semibold mb-0">Javascript</p>
+            <p class="text-white text-uppercase mb-0">70%</p>
+          </div>
+          <div class="progress-bar">
+            <span class="progress" style="width: 70%;"></span>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <div class="d-flex align-items-centers justify-content-between mb-2">
+            <p class="text-white text-uppercase fw-semibold mb-0">HTML</p>
+            <p class="text-white text-uppercase mb-0">85%</p>
+          </div>
+          <div class="progress-bar">
+            <span class="progress" style="width: 85%;"></span>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <div class="d-flex align-items-centers justify-content-between mb-2">
+            <p class="text-white text-uppercase fw-semibold mb-0">CSS</p>
+            <p class="text-white text-uppercase mb-0">80%</p>
+          </div>
+          <div class="progress-bar">
+            <span class="progress" style="width: 80%;"></span>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <div class="d-flex align-items-centers justify-content-between mb-2">
+            <p class="text-white text-uppercase fw-semibold mb-0">PHP</p>
+            <p class="text-white text-uppercase mb-0">80%</p>
+          </div>
+          <div class="progress-bar">
+            <span class="progress" style="width: 80%;"></span>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <div class="d-flex align-items-centers justify-content-between mb-2">
+            <p class="text-white text-uppercase fw-semibold mb-0">DART</p>
+            <p class="text-white text-uppercase mb-0">70%</p>
+          </div>
+          <div class="progress-bar">
+            <span class="progress" style="width: 70%;"></span>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <div class="d-flex align-items-centers justify-content-between mb-2">
+            <p class="text-white text-uppercase fw-semibold mb-0">CONSTRUCT 3</p>
+            <p class="text-white text-uppercase mb-0">80%</p>
+          </div>
+          <div class="progress-bar">
+            <span class="progress" style="width: 80%;"></span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-5">
+          <img src="assets/WhatsApp Image 2025-12-01 at 19.39.13.jpeg" class="skills-img" alt="">
+        </div>
+    </div>
+  </div>
+ </section>
+
+ <!-- Educated -->
+  <section class="timeline-section" id="timeline">
+  <div class="container">
+    <div class="row align-items-center justify-content-between">
+      <div class="col-md-6">
+        <p class="text-orange fw-semibold">Timeline</p>
+        <h2 class="section-tittle mb-5">Educated</h2>
+
+        <div class="row py-3 border-bottom">
+          <div class="col-md-4">2014 - 2020</div>
+          <div class="col-md-4">SDIT AL-A'LAA</div>
+        </div>
+
+        <div class="row py-3 border-bottom">
+          <div class="col-md-4">2020 - 2023</div>
+          <div class="col-md-4">SMPIT ASY-SYIFA QOLBU</div>
+        </div>
+
+        <div class="row py-3 border-bottom">
+          <div class="col-md-4">2023 - Present</div>
+          <div class="col-md-4">SMK BINA MANDIRI MULTIMEDIA</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </section>
+
+
+
+<!-- Sertifikat -->
+<section class="certificate-section" id="certificate">
+  <div class="container">
+    <p class="text-orange fw-semibold">Latest Achievement</p>
+    <h2 class="section-title mb-5">Certificate</h2>
+
+    <div class="swiper certif-swiper">
+
+      <div class="swiper-wrapper">
+
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+          <div class="card">
+            <div class="card-body">
+              <img src="assets/sertifikatMicrovac.jpeg" class="card-img-top rounded mb-3">
+              <h6 class="fw-semibold">Sertifikat PT MICROVAC</h6>
+              <a href="https://drive.google.com/drive/folders/1j5LFo3AjMHftGDfFaRpN34RpPgQmvOkN" class="text-orange">Detail Sertifikat</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+          <div class="card">
+            <div class="card-body">
+              <img src="assets/Sertifikatsololearn.jpeg" class="card-img-top rounded mb-3">
+              <h6 class="fw-semibold">Sertifikat SoloLearn</h6>
+              <a href="https://drive.google.com/drive/folders/1j5LFo3AjMHftGDfFaRpN34RpPgQmvOkN" class="text-orange">Detail Sertifikat</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide">
+          <div class="card">
+            <div class="card-body">
+              <img src="assets/Dicoding.png" class="card-img-top rounded mb-3">
+              <h6 class="fw-semibold">Sertifikat Dicoding</h6>
+              <a href="https://drive.google.com/drive/folders/1j5LFo3AjMHftGDfFaRpN34RpPgQmvOkN" class="text-orange">Detail Sertifikat</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="swiper-slide">
+          <div class="card">
+            <div class="card-body">
+              <img src="assets/smp.jpeg" class="card-img-top rounded mb-3">
+              <h6 class="fw-semibold">Sertifikat Dicoding</h6>
+              <a href="https://drive.google.com/drive/folders/1j5LFo3AjMHftGDfFaRpN34RpPgQmvOkN" class="text-orange">Detail Sertifikat</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- PAGINATION + NEXT/PREV -->
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <p class="text-orange fw-semibold">Get In Touch</p>
+    <h2 class="section-title mb-5">Contact Me</h2>
+
+    <div class="row align-items-start justify-content-between">
+
+      <!-- LEFT -->
+      <div class="col-md-6 mb-4">
+        <p class="text-secondary mb-3">
+          Please fill out the form on this section to contact with me. Or call 
+          between 9:00 a.m and 8:00 p.m. ET, Monday through Friday
+        </p>
+
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <i class="bi bi-geo"></i>
+          <div>16960 Maula Danish Wardana, Bogor, Jawa Barat</div>
+        </div>
+
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <i class="bi bi-telephone"></i>
+          <div>+62 895 3173 5928</div>
+        </div>
+
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <i class="bi bi-envelope"></i>
+          <div>mauladanishwardana021@gmail.com</div>
+        </div>
+
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <i class="bi bi-globe"></i>
+          <div>madaw21.com</div>
+        </div>
+      </div>
+
+      <!-- RIGHT (FORM) -->
+      <div class="col-md-5">
+        <form action="#">
+          <input 
+          type="text" 
+          name="name" 
+          id="name" 
+          placeholder="Name"
+          class="form-control rounded-0 mb-2">
+
+          <input 
+          type="email" 
+          name="email" 
+          id="email" 
+          placeholder="Email"
+          class="form-control rounded-0 mb-2">
+
+          <textarea 
+          name="body" 
+          id="body" 
+          placeholder="Message" 
+          rows="4"
+          class="form-control rounded-0 mb-3"></textarea>
+
+          <button class="btn btn-orange w-100 rounded-0">Submit</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<footer class="py-3">
+  <div class="container">
+    <p class="text-white fs-7 mb-0">
+      Copyright &copy; 2025 Madaw Wardana. All Right Reserved
+    </p>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+<!-- Bootstrap JS -->
+<script src="vendors/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@8.4.5/swiper-bundle.min.js"></script>
+
+<script>
+  var swiper = new Swiper(".portfolio-swiper", {
+    loop: true,
+    slidesPerView: 3,
+    spaceBetween: 30,
+
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+
+    breakpoints: {
+      0: { slidesPerView: 1 },
+      576: { slidesPerView: 2 },
+      992: { slidesPerView: 3 }
+    }
+  });
+</script>
+
+<script>
+  var swiper2 = new Swiper(".certif-swiper", {
+    loop: true,
+    slidesPerView: 3,
+    spaceBetween: 30,
+
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+
+    breakpoints: {
+      0: { slidesPerView: 1 },
+      576: { slidesPerView: 2 },
+      992: { slidesPerView: 3 },
+    }
+  });
+</script>
+
+
+</body>
+</html>
